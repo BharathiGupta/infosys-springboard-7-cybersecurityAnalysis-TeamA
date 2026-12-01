@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "10928780c1665aebc536",
   "position": {
     "x": 582.608695652174,
@@ -17,22 +17,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Cybersecurity_attacks"
-                        }
-                      },
-                      "Property": "Alerts/Warnings"
+                    "SourceRef": {
+                      "Entity": "Cybersecurity_attacks"
                     }
                   },
-                  "Function": 5
+                  "Property": "Total Security Alerts"
                 }
               },
-              "queryRef": "Min(Cybersecurity_attacks.Alerts/Warnings)",
-              "nativeQueryRef": "Count of Alerts/Warnings"
+              "queryRef": "Cybersecurity_attacks.Total Security Alerts",
+              "nativeQueryRef": "Total Security Alerts"
             }
           ]
         }
@@ -41,18 +36,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Cybersecurity_attacks"
-                      }
-                    },
-                    "Property": "Alerts/Warnings"
+                  "SourceRef": {
+                    "Entity": "Cybersecurity_attacks"
                   }
                 },
-                "Function": 5
+                "Property": "Total Security Alerts"
               }
             },
             "direction": "Descending"
@@ -107,6 +97,20 @@
           },
           "selector": {
             "id": "default"
+          }
+        },
+        {
+          "properties": {
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Cybersecurity_attacks.Total Security Alerts"
           }
         }
       ],

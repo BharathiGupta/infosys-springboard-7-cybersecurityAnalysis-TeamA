@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "4f2ed2e0ba5256e85560",
   "position": {
     "x": 811.59420289855075,
@@ -23,11 +23,11 @@
                       "Entity": "Cybersecurity_attacks"
                     }
                   },
-                  "Property": "Security Log Records"
+                  "Property": "Firewall Blank Count"
                 }
               },
-              "queryRef": "Cybersecurity_attacks.Security Log Records",
-              "nativeQueryRef": "Security Log Records"
+              "queryRef": "Cybersecurity_attacks.Total Firewall Logs",
+              "nativeQueryRef": "Firewall Blank Count"
             }
           ]
         }
@@ -42,7 +42,7 @@
                     "Entity": "Cybersecurity_attacks"
                   }
                 },
-                "Property": "Security Log Records"
+                "Property": "Firewall Blank Count"
               }
             },
             "direction": "Descending"
@@ -100,6 +100,34 @@
           },
           "selector": {
             "id": "default"
+          }
+        },
+        {
+          "properties": {
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Cybersecurity_attacks.Total Malware"
+          }
+        },
+        {
+          "properties": {
+            "labelPrecision": {
+              "expr": {
+                "Literal": {
+                  "Value": "2L"
+                }
+              }
+            }
+          },
+          "selector": {
+            "metadata": "Cybersecurity_attacks.Total Firewall Logs"
           }
         }
       ]

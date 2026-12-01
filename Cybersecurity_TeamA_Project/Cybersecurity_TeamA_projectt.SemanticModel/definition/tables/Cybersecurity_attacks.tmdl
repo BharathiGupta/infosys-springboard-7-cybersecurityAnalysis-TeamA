@@ -117,6 +117,37 @@ table Cybersecurity_attacks
 		formatString: 0
 		lineageTag: 922825da-bd43-4515-a077-be5fd5dadb56
 
+	measure 'Total Security Alerts' = ```
+			
+			CALCULATE(
+			    COUNTROWS('Cybersecurity_attacks'),
+			    'Cybersecurity_attacks'[Alerts/Warnings] = "Alert Triggered"
+			)
+			
+			```
+		formatString: 0
+		lineageTag: f0f13bf4-c177-4633-b4eb-3532fd6c0fe4
+
+	measure 'Firewall Blank Count' = ```
+			
+			COUNTBLANK('Cybersecurity_attacks'[Firewall Logs])
+			
+			
+			```
+		formatString: 0
+		lineageTag: 2f4818e4-35d5-457a-b11f-44ef07672c4f
+
+	measure 'Total Malware' = ```
+			
+			CALCULATE(
+			    COUNTROWS('Cybersecurity_attacks'),
+			    'Cybersecurity_attacks'[Malware Indicators] = "IoC Detected"
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 2bf0eb3d-f4df-4221-97be-97a722812739
+
 	column Timestamp
 		dataType: dateTime
 		formatString: General Date
