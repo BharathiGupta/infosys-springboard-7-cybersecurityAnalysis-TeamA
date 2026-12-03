@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "754f80eece578f25c4c2",
   "position": {
     "x": 822.85714285714289,
@@ -62,21 +62,6 @@
               "queryRef": "Cybersecurity_attacks.Geo-location Data",
               "nativeQueryRef": "Geo-location Data",
               "active": false
-            },
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "QA_ExactDuplicates"
-                    }
-                  },
-                  "Property": "Severity Level"
-                }
-              },
-              "queryRef": "QA_ExactDuplicates.Severity Level",
-              "nativeQueryRef": "Severity Level",
-              "active": false
             }
           ]
         }
@@ -128,12 +113,6 @@
           {
             "queryRefs": [
               "Cybersecurity_attacks.Geo-location Data"
-            ],
-            "isCollapsed": true
-          },
-          {
-            "queryRefs": [
-              "QA_ExactDuplicates.Severity Level"
             ],
             "isCollapsed": true
           }
@@ -327,65 +306,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "5012b32c48ae89990091",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Incident Count"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "8febbf292779b02e3b55",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Geo-location Data"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "da15a6c4bf867a7c2e80",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Attack Type"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "594cafb56377b492edc8",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "QA_ExactDuplicates"
-              }
-            },
-            "Property": "Severity Level"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

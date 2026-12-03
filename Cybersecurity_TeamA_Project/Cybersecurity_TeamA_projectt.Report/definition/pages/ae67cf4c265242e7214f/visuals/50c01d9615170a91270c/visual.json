@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "50c01d9615170a91270c",
   "position": {
     "x": 12.857142857142858,
@@ -441,34 +441,6 @@
             }
           ]
         }
-      },
-      {
-        "name": "97735b2ee889e3003ad0",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Incident Count"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "81e05627923c7303c24e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Attack Type"
-          }
-        },
-        "type": "Categorical"
       }
     ]
   }

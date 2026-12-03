@@ -1,23 +1,23 @@
-table QA_ExactDuplicates
-	lineageTag: a090060e-c9ac-467a-a30a-ca6ec86d74fb
+table Duplicate_Check
+	lineageTag: 2a1224b1-d7c4-4c0a-aab1-3f9c1904bb45
 
 	column Timestamp
 		dataType: dateTime
 		formatString: General Date
-		lineageTag: ca821090-dd7e-46de-986c-9b32d4dab67a
+		lineageTag: fd84e904-8431-4904-8a69-d728a91aa65b
 		summarizeBy: none
 		sourceColumn: Timestamp
 
 		variation Variation
 			isDefault
-			relationship: a627a2ac-7d1a-45d4-a40e-d1c803a9fc68
-			defaultHierarchy: LocalDateTable_1fbf258a-5e90-4d5f-9b98-7ead95927118.'Date Hierarchy'
+			relationship: d463e135-3e79-47a8-b79c-cc4abe49a0a7
+			defaultHierarchy: LocalDateTable_77940bb0-d097-4aa2-96db-96d1a2115db4.'Date Hierarchy'
 
 		annotation SummarizationSetBy = Automatic
 
 	column 'Source IP Address'
 		dataType: string
-		lineageTag: 84a45520-4af0-4061-adfc-a8f78025b51a
+		lineageTag: 7af44068-f66a-4586-ac21-8f0204dd1475
 		summarizeBy: none
 		sourceColumn: Source IP Address
 
@@ -25,7 +25,7 @@ table QA_ExactDuplicates
 
 	column 'Destination IP Address'
 		dataType: string
-		lineageTag: b62ecf52-d69b-4be2-8c5d-ba5b2e111aea
+		lineageTag: 7a5be1e3-7a51-4d02-8751-984c675f5861
 		summarizeBy: none
 		sourceColumn: Destination IP Address
 
@@ -34,7 +34,7 @@ table QA_ExactDuplicates
 	column 'Source Port'
 		dataType: int64
 		formatString: 0
-		lineageTag: 22fb4fdb-0c79-4a45-8c3a-7923503f5ab3
+		lineageTag: e24c9f5c-93ae-4cb9-b74f-2fb6a3b22d95
 		summarizeBy: sum
 		sourceColumn: Source Port
 
@@ -43,7 +43,7 @@ table QA_ExactDuplicates
 	column 'Destination Port'
 		dataType: int64
 		formatString: 0
-		lineageTag: e2ba5320-9ccd-4855-8276-f51900f9dd99
+		lineageTag: a27fdbf2-5485-40e8-98e1-ef9beba8b582
 		summarizeBy: sum
 		sourceColumn: Destination Port
 
@@ -51,7 +51,7 @@ table QA_ExactDuplicates
 
 	column Protocol
 		dataType: string
-		lineageTag: 5f221c86-85a5-4913-83e2-91dbf7bd7d98
+		lineageTag: 3bd3adf0-dbc4-4145-bb59-bb2b654eb669
 		summarizeBy: none
 		sourceColumn: Protocol
 
@@ -60,7 +60,7 @@ table QA_ExactDuplicates
 	column 'Packet Length'
 		dataType: int64
 		formatString: 0
-		lineageTag: 712a6e34-27c8-404b-8ba2-1264cf519f03
+		lineageTag: 289aaf77-4e70-4ca2-af2d-d78d4d051f74
 		summarizeBy: sum
 		sourceColumn: Packet Length
 
@@ -68,7 +68,7 @@ table QA_ExactDuplicates
 
 	column 'Packet Type'
 		dataType: string
-		lineageTag: 36531309-a9fe-48e3-8744-92948b990426
+		lineageTag: 9ad42502-48c2-4b3d-9d50-4f7b200a4bcf
 		summarizeBy: none
 		sourceColumn: Packet Type
 
@@ -76,7 +76,7 @@ table QA_ExactDuplicates
 
 	column 'Traffic Type'
 		dataType: string
-		lineageTag: 65a765ee-a7a0-4adc-b944-f991ee5ed9d8
+		lineageTag: d543de4d-af18-435a-b0d8-f200f7f8148f
 		summarizeBy: none
 		sourceColumn: Traffic Type
 
@@ -84,7 +84,7 @@ table QA_ExactDuplicates
 
 	column 'Payload Data'
 		dataType: string
-		lineageTag: 7c75c858-ce98-4824-bda9-d553fb01fdac
+		lineageTag: 3bdccf52-e71f-4d23-a277-37436603b302
 		summarizeBy: none
 		sourceColumn: Payload Data
 
@@ -92,7 +92,7 @@ table QA_ExactDuplicates
 
 	column 'Malware Indicators'
 		dataType: string
-		lineageTag: 29f31cf0-49e5-4fef-b5b0-9347db1e74bc
+		lineageTag: 27ca4ff5-b9c7-4140-997e-f33e965090d4
 		summarizeBy: none
 		sourceColumn: Malware Indicators
 
@@ -100,7 +100,7 @@ table QA_ExactDuplicates
 
 	column 'Anomaly Scores'
 		dataType: double
-		lineageTag: 1917270e-473f-4922-a86a-bbbfa754c149
+		lineageTag: c357e987-d560-45ea-a8af-8c34a44bb252
 		summarizeBy: sum
 		sourceColumn: Anomaly Scores
 
@@ -110,7 +110,7 @@ table QA_ExactDuplicates
 
 	column Alerts/Warnings
 		dataType: string
-		lineageTag: 9472fa06-5239-469b-afaf-d00c6d24823e
+		lineageTag: 63191da9-00b1-4e68-856e-d161d9b55af2
 		summarizeBy: none
 		sourceColumn: Alerts/Warnings
 
@@ -118,7 +118,7 @@ table QA_ExactDuplicates
 
 	column 'Attack Type'
 		dataType: string
-		lineageTag: 2475daa9-dc3e-451d-b521-88e51925a583
+		lineageTag: f72df560-204a-4b59-a469-c06074506b32
 		summarizeBy: none
 		sourceColumn: Attack Type
 
@@ -126,7 +126,7 @@ table QA_ExactDuplicates
 
 	column 'Attack Signature'
 		dataType: string
-		lineageTag: ea3a002f-c7ae-4ca6-a778-00a953341903
+		lineageTag: 9624e440-37b0-4cab-8401-4fd28283b096
 		summarizeBy: none
 		sourceColumn: Attack Signature
 
@@ -134,7 +134,7 @@ table QA_ExactDuplicates
 
 	column 'Action Taken'
 		dataType: string
-		lineageTag: f81a12cd-0ccd-4019-8171-ef556b135fcb
+		lineageTag: 27cb1fe3-c59f-4e5d-b676-0488a6e82e6d
 		summarizeBy: none
 		sourceColumn: Action Taken
 
@@ -142,7 +142,7 @@ table QA_ExactDuplicates
 
 	column 'Severity Level'
 		dataType: string
-		lineageTag: 96f74114-00dc-4301-9d3d-e489154d2e93
+		lineageTag: ac76609a-9a5d-4533-be25-67163eb1a84b
 		summarizeBy: none
 		sourceColumn: Severity Level
 
@@ -150,7 +150,7 @@ table QA_ExactDuplicates
 
 	column 'User Information'
 		dataType: string
-		lineageTag: 5fed67db-a912-44d8-9bfa-3240245a5b9c
+		lineageTag: d5b97100-47e3-4c19-8a10-d8b27e19602a
 		summarizeBy: none
 		sourceColumn: User Information
 
@@ -158,7 +158,7 @@ table QA_ExactDuplicates
 
 	column 'Device Information'
 		dataType: string
-		lineageTag: d9685255-dd2f-4b5c-9142-f9ce473d726f
+		lineageTag: bb9f518b-8c7d-4733-a7e1-ee758a4dfd6c
 		summarizeBy: none
 		sourceColumn: Device Information
 
@@ -166,7 +166,7 @@ table QA_ExactDuplicates
 
 	column 'Network Segment'
 		dataType: string
-		lineageTag: 62548d57-6853-4c68-80f5-5ff596a59a7f
+		lineageTag: d9db2911-c186-4e46-9367-b2e1af3e290b
 		summarizeBy: none
 		sourceColumn: Network Segment
 
@@ -174,7 +174,7 @@ table QA_ExactDuplicates
 
 	column 'Geo-location Data'
 		dataType: string
-		lineageTag: 58432f47-ba80-43a1-b524-7de97b6f34a1
+		lineageTag: 94ec3a14-9ac6-4338-aa05-a398a0a4ff78
 		summarizeBy: none
 		sourceColumn: Geo-location Data
 
@@ -182,7 +182,7 @@ table QA_ExactDuplicates
 
 	column 'Proxy Information'
 		dataType: string
-		lineageTag: eb0eac86-83d7-4241-9418-0778b47a3862
+		lineageTag: 992de1dc-7ad8-404f-8010-157e33acbcdb
 		summarizeBy: none
 		sourceColumn: Proxy Information
 
@@ -190,7 +190,7 @@ table QA_ExactDuplicates
 
 	column 'Firewall Logs'
 		dataType: string
-		lineageTag: 488f7ccf-e53e-4ee7-af86-7362469a6b7a
+		lineageTag: eb4049ec-77fd-4549-9d2f-442cfab663cb
 		summarizeBy: none
 		sourceColumn: Firewall Logs
 
@@ -198,7 +198,7 @@ table QA_ExactDuplicates
 
 	column 'IDS/IPS Alerts'
 		dataType: string
-		lineageTag: 59746cc7-45e3-42be-b700-d80b2cc492e6
+		lineageTag: 5b914b45-39f3-4402-a317-65e88496ddb9
 		summarizeBy: none
 		sourceColumn: IDS/IPS Alerts
 
@@ -206,20 +206,31 @@ table QA_ExactDuplicates
 
 	column 'Log Source'
 		dataType: string
-		lineageTag: cd08247f-ea52-4bda-b1a6-669a983e3527
+		lineageTag: 7cf3dfd6-9bb8-453c-9fe6-61b7dfabcce2
 		summarizeBy: none
 		sourceColumn: Log Source
 
 		annotation SummarizationSetBy = Automatic
 
-	partition QA_ExactDuplicates = m
+	column Record_Count
+		dataType: int64
+		formatString: 0
+		lineageTag: c6cd26db-a988-447f-838c-1d076a49f908
+		summarizeBy: sum
+		sourceColumn: Record_Count
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Duplicate_Check = m
 		mode: import
 		source =
 				let
-				    Source = Cybersecurity_attacks,
-				    #"Kept Duplicates" = let columnNames = {"Timestamp", "Source IP Address", "Destination IP Address", "Source Port", "Destination Port", "Protocol", "Packet Length", "Packet Type", "Traffic Type", "Payload Data", "Malware Indicators", "Anomaly Scores", "Alerts/Warnings", "Attack Type", "Attack Signature", "Action Taken", "Severity Level", "User Information", "Device Information", "Network Segment", "Geo-location Data", "Proxy Information", "Firewall Logs", "IDS/IPS Alerts", "Log Source"}, addCount = Table.Group(Source, columnNames, {{"Count", Table.RowCount, type number}}), selectDuplicates = Table.SelectRows(addCount, each [Count] > 1), removeCount = Table.RemoveColumns(selectDuplicates, "Count") in Table.Join(Source, columnNames, removeCount, columnNames, JoinKind.Inner)
+				    Source = Cybersecurity_Cleaning,
+				    #"Grouped Rows" = Table.Group(Source, {"Timestamp", "Source IP Address", "Destination IP Address", "Source Port", "Destination Port", "Protocol", "Packet Length", "Packet Type", "Traffic Type", "Payload Data", "Malware Indicators", "Anomaly Scores", "Alerts/Warnings", "Attack Type", "Attack Signature", "Action Taken", "Severity Level", "User Information", "Device Information", "Network Segment", "Geo-location Data", "Proxy Information", "Firewall Logs", "IDS/IPS Alerts", "Log Source"}, {{"Record_Count", each Table.RowCount(_), Int64.Type}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Grouped Rows", each true),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Filtered Rows",{{"Anomaly Scores", type number}})
 				in
-				    #"Kept Duplicates"
+				    #"Changed Type"
 
 	annotation PBI_NavigationStepName = Navigation
 

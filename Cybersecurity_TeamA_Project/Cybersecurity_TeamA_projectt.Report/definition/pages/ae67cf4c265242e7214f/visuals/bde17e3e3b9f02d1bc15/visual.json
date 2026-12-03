@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "bde17e3e3b9f02d1bc15",
   "position": {
     "x": 450.00000000000006,
@@ -251,51 +251,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "a61c19547441f16ca19e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Attack Type"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "bdfebf3870f3e7f2e59a",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Incident Count"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "709e407a051dcd9bc971",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Geo-location Data"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

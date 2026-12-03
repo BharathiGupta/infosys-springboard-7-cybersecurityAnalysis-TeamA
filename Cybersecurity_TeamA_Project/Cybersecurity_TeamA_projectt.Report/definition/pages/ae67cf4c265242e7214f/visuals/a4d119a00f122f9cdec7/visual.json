@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "a4d119a00f122f9cdec7",
   "position": {
     "x": 12.857142857142858,
@@ -52,20 +52,6 @@
                 }
               }
             },
-            "showLassoButton": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            },
-            "geocodingCulture": {
-              "expr": {
-                "Literal": {
-                  "Value": "''"
-                }
-              }
-            },
             "centerLatitude": {
               "expr": {
                 "Literal": {
@@ -84,6 +70,13 @@
               "expr": {
                 "Literal": {
                   "Value": "4D"
+                }
+              }
+            },
+            "showLassoButton": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }
@@ -152,23 +145,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "d1bd5ac387a07d2178a3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Geo-location Data"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

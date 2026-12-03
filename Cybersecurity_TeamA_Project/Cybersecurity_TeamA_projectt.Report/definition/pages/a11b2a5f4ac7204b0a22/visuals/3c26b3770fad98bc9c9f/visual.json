@@ -1,13 +1,13 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
-  "name": "d8f08ad7b788c0dd4301",
+  "name": "3c26b3770fad98bc9c9f",
   "position": {
-    "x": 1043.0379746835442,
-    "y": 77.215189873417714,
-    "z": 2000,
-    "height": 97.468354430379748,
-    "width": 227.84810126582278,
-    "tabOrder": 2000
+    "x": 1047.6773927978311,
+    "y": 75.581609913273056,
+    "z": 13000,
+    "height": 98.837489886587832,
+    "width": 223.25644774382192,
+    "tabOrder": 13000
   },
   "visual": {
     "visualType": "cardVisual",
@@ -23,11 +23,11 @@
                       "Entity": "Cybersecurity_attacks"
                     }
                   },
-                  "Property": "Average Anomaly Score"
+                  "Property": "Maximum Anomaly Score"
                 }
               },
-              "queryRef": "Cybersecurity_attacks.Average Anomaly Score",
-              "nativeQueryRef": "Average Anomaly Score"
+              "queryRef": "Cybersecurity_attacks.Maximum Anomaly Score",
+              "nativeQueryRef": "Maximum Anomaly Score"
             }
           ]
         }
@@ -42,7 +42,7 @@
                     "Entity": "Cybersecurity_attacks"
                   }
                 },
-                "Property": "Average Anomaly Score"
+                "Property": "Maximum Anomaly Score"
               }
             },
             "direction": "Descending"
@@ -52,57 +52,13 @@
       }
     },
     "objects": {
-      "shapeCustomRectangle": [
-        {
-          "properties": {
-            "rectangleRoundedCurve": {
-              "expr": {
-                "Literal": {
-                  "Value": "0L"
-                }
-              }
-            },
-            "tileShape": {
-              "expr": {
-                "Literal": {
-                  "Value": "'rectangle'"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
       "value": [
-        {
-          "properties": {
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
-      "label": [
         {
           "properties": {
             "bold": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -115,13 +71,59 @@
                       "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             },
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "24D"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        },
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "label": [
+        {
+          "properties": {
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             },
@@ -185,7 +187,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Average Anamoly Scores'"
+                  "Value": "'Maximum Anomaly Score'"
                 }
               }
             },
@@ -195,16 +197,36 @@
                   "Value": "true"
                 }
               }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
             },
-            "fontColor": {
+            "color": {
               "solid": {
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
+                      "ColorId": 2,
+                      "Percent": 0.4
                     }
                   }
+                }
+              }
+            },
+            "position": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Inner'"
                 }
               }
             }
