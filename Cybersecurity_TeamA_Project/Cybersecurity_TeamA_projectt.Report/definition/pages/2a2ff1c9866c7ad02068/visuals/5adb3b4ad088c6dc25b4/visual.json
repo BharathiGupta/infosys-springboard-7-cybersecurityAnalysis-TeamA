@@ -17,22 +17,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Cybersecurity_attacks"
-                        }
-                      },
-                      "Property": "Malware Indicators"
+                    "SourceRef": {
+                      "Entity": "Cybersecurity_Cleaning"
                     }
                   },
-                  "Function": 5
+                  "Property": "Malware-Flagged Incidents"
                 }
               },
-              "queryRef": "Min(Cybersecurity_attacks.Malware Indicators)",
-              "nativeQueryRef": "Count of Malware Indicators"
+              "queryRef": "Cybersecurity_Cleaning.Malware-Flagged Incidents",
+              "nativeQueryRef": "Malware-Flagged Incidents"
             }
           ]
         }
@@ -41,18 +36,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Cybersecurity_attacks"
-                      }
-                    },
-                    "Property": "Malware Indicators"
+                  "SourceRef": {
+                    "Entity": "Cybersecurity_Cleaning"
                   }
                 },
-                "Function": 5
+                "Property": "Malware-Flagged Incidents"
               }
             },
             "direction": "Descending"

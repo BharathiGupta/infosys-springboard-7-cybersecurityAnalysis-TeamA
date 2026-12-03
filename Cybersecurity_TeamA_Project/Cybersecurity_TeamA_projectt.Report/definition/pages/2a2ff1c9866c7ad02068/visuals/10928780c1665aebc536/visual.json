@@ -17,22 +17,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Cybersecurity_attacks"
-                        }
-                      },
-                      "Property": "Alerts/Warnings"
+                    "SourceRef": {
+                      "Entity": "Cybersecurity_Cleaning"
                     }
                   },
-                  "Function": 5
+                  "Property": "Security Alert Incidents"
                 }
               },
-              "queryRef": "Min(Cybersecurity_attacks.Alerts/Warnings)",
-              "nativeQueryRef": "Count of Alerts/Warnings"
+              "queryRef": "Cybersecurity_Cleaning.Security Alert Incidents",
+              "nativeQueryRef": "Security Alert Incidents"
             }
           ]
         }
@@ -41,18 +36,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Cybersecurity_attacks"
-                      }
-                    },
-                    "Property": "Alerts/Warnings"
+                  "SourceRef": {
+                    "Entity": "Cybersecurity_Cleaning"
                   }
                 },
-                "Function": 5
+                "Property": "Security Alert Incidents"
               }
             },
             "direction": "Descending"

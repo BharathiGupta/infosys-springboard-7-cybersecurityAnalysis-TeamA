@@ -1,6 +1,28 @@
 table Cybersecurity_Cleaning
 	lineageTag: f08b87d3-8492-4d7d-aaf4-6fcd639e76f7
 
+	measure 'Security Alert Incidents' =
+			
+			COUNTROWS(
+			    FILTER(
+			        'cybersecurity_attacks',
+			        LEN(TRIM(COALESCE('cybersecurity_attacks'[Alerts/Warnings], ""))) > 0
+			    )
+			)
+		formatString: 0
+		lineageTag: d0bfe85b-2ed2-49d9-83a6-e4ce744f9c70
+
+	measure 'Malware-Flagged Incidents' =
+			
+			COUNTROWS(
+			    FILTER(
+			        'cybersecurity_attacks',
+			        LEN(TRIM(COALESCE('cybersecurity_attacks'[Malware Indicators], ""))) > 0
+			    )
+			)
+		formatString: 0
+		lineageTag: 655533b7-8c8a-42a9-a03e-b64aa5707318
+
 	column Timestamp
 		dataType: dateTime
 		formatString: General Date
