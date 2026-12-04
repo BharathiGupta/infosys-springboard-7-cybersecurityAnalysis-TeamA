@@ -7,37 +7,3 @@ relationship cd27cd76-034d-4e3f-56f4-09973776dcd5
 	fromColumn: Cybersecurity_attacks.Date
 	toColumn: Dim_Date.Date
 
-relationship e2c78d89-eb53-4e99-a21c-6e647545b2da
-	joinOnDateBehavior: datePartOnly
-	fromColumn: Cybersecurity_Cleaning.Timestamp
-	toColumn: LocalDateTable_3d5ffea8-407c-4c07-9757-903b60a714b9.Date
-
-relationship d463e135-3e79-47a8-b79c-cc4abe49a0a7
-	joinOnDateBehavior: datePartOnly
-	fromColumn: Duplicate_Check.Timestamp
-	toColumn: LocalDateTable_77940bb0-d097-4aa2-96db-96d1a2115db4.Date
-
-relationship AutoDetected_16a3396b-db3f-4f4a-9ab4-27288522b4d7
-	crossFilteringBehavior: bothDirections
-	fromCardinality: one
-	fromColumn: Cybersecurity_Cleaning.'Source IP Address'
-	toColumn: Cybersecurity_attacks.'Source IP Address'
-
-relationship AutoDetected_d94dcf44-edf5-47fd-8cc8-4eacb5c392dc
-	crossFilteringBehavior: bothDirections
-	fromCardinality: one
-	fromColumn: Duplicate_Check.'Source IP Address'
-	toColumn: Cybersecurity_attacks.'Source IP Address'
-
-relationship AutoDetected_6f112b2d-cd8c-4052-922a-ba2868ffbb2f
-	isActive: false
-	crossFilteringBehavior: bothDirections
-	fromCardinality: one
-	fromColumn: Duplicate_Check.'Destination IP Address'
-	toColumn: Cybersecurity_Cleaning.'Destination IP Address'
-
-relationship 124c67a2-361b-4097-befd-4bc8249efbcb
-	joinOnDateBehavior: datePartOnly
-	fromColumn: Cybersecurity_Cleaning.'Incident Date'
-	toColumn: LocalDateTable_1d0ead55-4aa0-40dc-bbb1-5e939f97ef51.Date
-
