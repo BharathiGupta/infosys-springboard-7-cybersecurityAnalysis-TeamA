@@ -3,13 +3,7 @@ table 'Security Log Sources'
 
 	measure 'Incidents by Log Source' =
 			
-			SWITCH(
-			    SELECTEDVALUE('Security Log Sources'[Log Source]),
-			    "IDS/IPS Alerts",
-			        COUNTA('Cybersecurity_attacks'[IDS/IPS Alerts]),
-			    "Firewall Logs",
-			        COUNTA('Cybersecurity_attacks'[Firewall Logs])
-			)
+			COUNTROWS('cybersecurity_attacks')
 		formatString: 0
 		lineageTag: 626ac95f-aa42-48d6-a211-c14c330ce3c5
 

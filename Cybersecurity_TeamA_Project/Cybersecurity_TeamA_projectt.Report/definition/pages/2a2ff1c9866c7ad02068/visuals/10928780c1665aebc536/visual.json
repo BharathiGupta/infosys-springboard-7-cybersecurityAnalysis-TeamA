@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Cybersecurity_Cleaning"
+                      "Entity": "Cybersecurity_attacks"
                     }
                   },
                   "Property": "Security Alert Incidents"
                 }
               },
-              "queryRef": "Cybersecurity_Cleaning.Security Alert Incidents",
+              "queryRef": "Cybersecurity_attacks.Security Alert Incidents",
               "nativeQueryRef": "Security Alert Incidents"
             }
           ]
@@ -39,7 +39,7 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Cybersecurity_Cleaning"
+                    "Entity": "Cybersecurity_attacks"
                   }
                 },
                 "Property": "Security Alert Incidents"
