@@ -20,13 +20,13 @@
                 "Measure": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "Cybersecurity_Cleaning"
+                      "Entity": "Cybersecurity_attacks"
                     }
                   },
                   "Property": "Malware-Flagged Incidents"
                 }
               },
-              "queryRef": "Cybersecurity_Cleaning.Malware-Flagged Incidents",
+              "queryRef": "Cybersecurity_attacks.Malware-Flagged Incidents",
               "nativeQueryRef": "Malware-Flagged Incidents"
             }
           ]
@@ -39,7 +39,7 @@
               "Measure": {
                 "Expression": {
                   "SourceRef": {
-                    "Entity": "Cybersecurity_Cleaning"
+                    "Entity": "Cybersecurity_attacks"
                   }
                 },
                 "Property": "Malware-Flagged Incidents"
