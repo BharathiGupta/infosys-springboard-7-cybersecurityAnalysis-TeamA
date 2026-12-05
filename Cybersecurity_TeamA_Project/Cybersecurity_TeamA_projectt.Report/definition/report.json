@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/report/3.3.0/schema.json",
   "themeCollection": {
     "baseTheme": {
       "name": "CY25SU11",
@@ -61,14 +61,14 @@
       "type": "SharedResources",
       "items": [
         {
-          "name": "CY25SU11",
-          "path": "BaseThemes/CY25SU11.json",
-          "type": "BaseTheme"
-        },
-        {
           "name": "AccessibleDefault",
           "path": "BuiltInThemes/AccessibleDefault.json",
           "type": "CustomTheme"
+        },
+        {
+          "name": "CY25SU11",
+          "path": "BaseThemes/CY25SU11.json",
+          "type": "BaseTheme"
         }
       ]
     },
@@ -76,6 +76,11 @@
       "name": "RegisteredResources",
       "type": "RegisteredResources",
       "items": [
+        {
+          "name": "Circuit_board_technology_backg5712022855744734.jpg",
+          "path": "Circuit_board_technology_backg5712022855744734.jpg",
+          "type": "Image"
+        },
         {
           "name": "Circuit_board_technology_backg9356475204753154.jpg",
           "path": "Circuit_board_technology_backg9356475204753154.jpg",
@@ -92,8 +97,13 @@
           "type": "Image"
         },
         {
-          "name": "Circuit_board_technology_backg5712022855744734.jpg",
-          "path": "Circuit_board_technology_backg5712022855744734.jpg",
+          "name": "WhatsApp_Image_2026-12-05_at_119218516044490908.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_119218516044490908.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_145131487327544884.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_145131487327544884.jpeg",
           "type": "Image"
         }
       ]
