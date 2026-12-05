@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "e1c92aac006ea5b33e26",
   "position": {
-    "x": 8.1395579906601743,
-    "y": 9.3023519893259135,
+    "x": 333.21769376873613,
+    "y": 8.4358909814869918,
     "z": 0,
-    "height": 74.418815914607308,
-    "width": 1076.7472427644745,
+    "height": 61.160209615780687,
+    "width": 485.06373143550195,
     "tabOrder": 0
   },
   "visual": {
@@ -19,20 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": " ",
-                    "textStyle": {
-                      "fontWeight": "bold",
-                      "fontSize": "24pt",
-                      "color": "#ffffff"
-                    }
-                  },
-                  {
                     "value": "Threat & Network Analysis",
                     "textStyle": {
                       "fontWeight": "bold",
+                      "fontFamily": "Lucida Sans Unicode",
                       "fontSize": "24pt",
-                      "textDecoration": "underline",
-                      "color": "#ffffff"
+                      "color": "#2e0534"
                     }
                   }
                 ],
@@ -50,7 +42,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "0D"
+                  "Value": "44D"
                 }
               }
             },
@@ -59,7 +51,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#114D7E'"
+                      "Value": "'#7E587C'"
                     }
                   }
                 }
@@ -83,7 +75,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#114D7E'"
+                      "Value": "'#3F053B'"
                     }
                   }
                 }
@@ -93,6 +85,13 @@
               "expr": {
                 "Literal": {
                   "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "4D"
                 }
               }
             }
@@ -113,9 +112,8 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 3,
-                      "Percent": -0.5
+                    "Literal": {
+                      "Value": "'#3F053B'"
                     }
                   }
                 }
@@ -125,6 +123,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'Inner'"
+                }
+              }
+            },
+            "preset": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Bottom'"
                 }
               }
             }

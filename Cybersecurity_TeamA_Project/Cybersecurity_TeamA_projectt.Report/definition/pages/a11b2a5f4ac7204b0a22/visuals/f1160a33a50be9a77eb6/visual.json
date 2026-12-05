@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "f1160a33a50be9a77eb6",
   "position": {
-    "x": 185.24933415970119,
-    "y": 9.6055210305030236,
+    "x": 359.30334558771341,
+    "y": 9.3023519893259135,
     "z": 7000,
-    "height": 60.377560763161867,
-    "width": 1085.4238764468416,
+    "height": 60.465287930618437,
+    "width": 587.21096932619832,
     "tabOrder": 7000
   },
   "visual": {
@@ -19,20 +19,12 @@
               {
                 "textRuns": [
                   {
-                    "value": "Cybersecurity Incident Overview",
+                    "value": "Cybersecurity Incident Overview ",
                     "textStyle": {
                       "fontWeight": "bold",
+                      "fontFamily": "Lucida Sans Unicode",
                       "fontSize": "24pt",
-                      "textDecoration": "underline",
-                      "color": "#ffffff"
-                    }
-                  },
-                  {
-                    "value": " ",
-                    "textStyle": {
-                      "fontWeight": "bold",
-                      "fontSize": "24pt",
-                      "color": "#ffffff"
+                      "color": "#052441"
                     }
                   }
                 ],
@@ -50,7 +42,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "7D"
+                  "Value": "41D"
                 }
               }
             },
@@ -58,8 +50,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#114D7E'"
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": -0.2
                     }
                   }
                 }

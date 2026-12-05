@@ -453,6 +453,50 @@ table Cybersecurity_attacks
 
 		annotation SummarizationSetBy = Automatic
 
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 97e16e56-f1b8-49ce-8f29-2e3c40e7d1d7
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 78895cc1-e8de-466f-be35-11598c232fff
+		summarizeBy: none
+		sourceColumn: Month Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: a89afae3-2e44-469a-af7e-955adb305cb9
+		summarizeBy: sum
+		sourceColumn: Month Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day
+		dataType: int64
+		formatString: 0
+		lineageTag: af76d2ae-b74f-44d8-bd82-bbb3daca5a30
+		summarizeBy: sum
+		sourceColumn: Day
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hour
+		dataType: int64
+		formatString: 0
+		lineageTag: 93db2fdf-58e2-4415-ad5d-f5710358c8e8
+		summarizeBy: sum
+		sourceColumn: Hour
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Cybersecurity_attacks = m
 		mode: import
 		source =
@@ -466,9 +510,27 @@ table Cybersecurity_attacks
 				    #"Kept Duplicates" = let columnNames = {"Alerts/Warnings"}, addCount = Table.Group(#"Cleaned Text", columnNames, {{"Count", Table.RowCount, type number}}), selectDuplicates = Table.SelectRows(addCount, each [Count] > 1), removeCount = Table.RemoveColumns(selectDuplicates, "Count") in Table.Join(#"Cleaned Text", columnNames, removeCount, columnNames, JoinKind.Inner),
 				    #"Trimmed Text1" = Table.TransformColumns(Table.TransformColumnTypes(#"Kept Duplicates", {{"Timestamp", type text}, {"Source Port", type text}, {"Destination Port", type text}, {"Packet Length", type text}, {"Anomaly Scores", type text}}, "en-IN"),{{"Malware Indicators", Text.Trim, type text}, {"Timestamp", Text.Trim, type text}, {"Source IP Address", Text.Trim, type text}, {"Destination IP Address", Text.Trim, type text}, {"Source Port", Text.Trim, type text}, {"Destination Port", Text.Trim, type text}, {"Protocol", Text.Trim, type text}, {"Packet Length", Text.Trim, type text}, {"Packet Type", Text.Trim, type text}, {"Traffic Type", Text.Trim, type text}, {"Payload Data", Text.Trim, type text}, {"Anomaly Scores", Text.Trim, type text}, {"Alerts/Warnings", Text.Trim, type text}, {"Attack Type", Text.Trim, type text}, {"Attack Signature", Text.Trim, type text}, {"Action Taken", Text.Trim, type text}, {"Severity Level", Text.Trim, type text}, {"User Information", Text.Trim, type text}, {"Device Information", Text.Trim, type text}, {"Network Segment", Text.Trim, type text}, {"Geo-location Data", Text.Trim, type text}, {"Proxy Information", Text.Trim, type text}, {"Firewall Logs", Text.Trim, type text}, {"IDS/IPS Alerts", Text.Trim, type text}, {"Log Source", Text.Trim, type text}}),
 				    #"Cleaned Text1" = Table.TransformColumns(#"Trimmed Text1",{{"Malware Indicators", Text.Clean, type text}, {"Timestamp", Text.Clean, type text}, {"Source IP Address", Text.Clean, type text}, {"Destination IP Address", Text.Clean, type text}, {"Source Port", Text.Clean, type text}, {"Destination Port", Text.Clean, type text}, {"Protocol", Text.Clean, type text}, {"Packet Length", Text.Clean, type text}, {"Packet Type", Text.Clean, type text}, {"Traffic Type", Text.Clean, type text}, {"Payload Data", Text.Clean, type text}, {"Anomaly Scores", Text.Clean, type text}, {"Alerts/Warnings", Text.Clean, type text}, {"Attack Type", Text.Clean, type text}, {"Attack Signature", Text.Clean, type text}, {"Action Taken", Text.Clean, type text}, {"Severity Level", Text.Clean, type text}, {"User Information", Text.Clean, type text}, {"Device Information", Text.Clean, type text}, {"Network Segment", Text.Clean, type text}, {"Geo-location Data", Text.Clean, type text}, {"Proxy Information", Text.Clean, type text}, {"Firewall Logs", Text.Clean, type text}, {"IDS/IPS Alerts", Text.Clean, type text}, {"Log Source", Text.Clean, type text}}),
-				    #"Changed Type1" = Table.TransformColumnTypes(#"Cleaned Text1",{{"Timestamp", type datetime}, {"Source IP Address", type text}, {"Destination IP Address", type text}, {"Source Port", Int64.Type}, {"Destination Port", Int64.Type}, {"Packet Length", Int64.Type}, {"Anomaly Scores", type number}})
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Cleaned Text1",{{"Timestamp", type datetime}, {"Source IP Address", type text}, {"Destination IP Address", type text}, {"Source Port", Int64.Type}, {"Destination Port", Int64.Type}, {"Packet Length", Int64.Type}, {"Anomaly Scores", type number}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Changed Type1", each true),
+				    #"Inserted Year" = Table.AddColumn(#"Filtered Rows", "Year", each Date.Year([Timestamp]), Int64.Type),
+				    #"Inserted Month Name" = Table.AddColumn(#"Inserted Year", "Month Name", each Date.MonthName([Timestamp]), type text),
+				    #"Inserted Month" = Table.AddColumn(#"Inserted Month Name", "Month", each Date.Month([Timestamp]), Int64.Type),
+				    #"Renamed Columns" = Table.RenameColumns(#"Inserted Month",{{"Month", "Month Number"}}),
+				    #"Inserted Day" = Table.AddColumn(#"Renamed Columns", "Day", each Date.Day([Timestamp]), Int64.Type),
+				    #"Inserted Hour" = Table.AddColumn(#"Inserted Day", "Hour", each Time.Hour([Timestamp]), Int64.Type),
+				    #"Replaced Value" = Table.ReplaceValue(#"Inserted Hour","","Not Recorded",Replacer.ReplaceValue,{"Alerts/Warnings"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","","Not Recorded",Replacer.ReplaceValue,{"Malware Indicators"}),
+				    #"Replaced Value2" = Table.ReplaceValue(#"Replaced Value1","","Not Recorded",Replacer.ReplaceValue,{"Proxy Information"}),
+				    #"Replaced Value3" = Table.ReplaceValue(#"Replaced Value2","","Not Recorded",Replacer.ReplaceValue,{"Firewall Logs"}),
+				    #"Replaced Value4" = Table.ReplaceValue(#"Replaced Value3","","Not Recorded",Replacer.ReplaceValue,{"IDS/IPS Alerts"}),
+				    #"Sorted Rows" = Table.Sort(#"Replaced Value4",{{"Month Name", Order.Ascending}, {"Year", Order.Ascending}, {"Day", Order.Ascending}, {"Hour", Order.Ascending}, {"IDS/IPS Alerts", Order.Ascending}, {"Timestamp", Order.Ascending}}),
+				    #"Replaced Value5" = Table.ReplaceValue(#"Sorted Rows","Not Recorded","Unknown",Replacer.ReplaceText,{"Malware Indicators"}),
+				    #"Replaced Value6" = Table.ReplaceValue(#"Replaced Value5","Not Recorded","Unknown",Replacer.ReplaceText,{"Alerts/Warnings"}),
+				    #"Replaced Value7" = Table.ReplaceValue(#"Replaced Value6","Not Recorded","Unknown",Replacer.ReplaceText,{"Proxy Information"}),
+				    #"Replaced Value8" = Table.ReplaceValue(#"Replaced Value7","Not Recorded","Unknown",Replacer.ReplaceText,{"Firewall Logs"}),
+				    #"Replaced Value9" = Table.ReplaceValue(#"Replaced Value8","Not Recorded","Unknown",Replacer.ReplaceText,{"IDS/IPS Alerts"})
 				in
-				    #"Changed Type1"
+				    #"Replaced Value9"
 
 	annotation PBI_NavigationStepName = Navigation
 
