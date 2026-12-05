@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "ed499c42c8e0d055bb3a",
   "position": {
-    "x": 824.42094505400917,
-    "y": 76.74440391193879,
+    "x": 823.55385706766754,
+    "y": 68.5416142245818,
     "z": 1000,
-    "height": 97.6746958879221,
-    "width": 212.79130175583029,
+    "height": 98.067232659786271,
+    "width": 213.00624728254652,
     "tabOrder": 1000
   },
   "visual": {
@@ -326,7 +326,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -346,6 +346,17 @@
                   "Value": "14D"
                 }
               }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#012A50'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -356,7 +367,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -375,7 +386,7 @@
             "position": {
               "expr": {
                 "Literal": {
-                  "Value": "'Inner'"
+                  "Value": "'Outer'"
                 }
               }
             }

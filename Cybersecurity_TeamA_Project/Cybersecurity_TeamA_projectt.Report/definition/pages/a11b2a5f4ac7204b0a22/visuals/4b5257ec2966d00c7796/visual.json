@@ -2,12 +2,12 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "4b5257ec2966d00c7796",
   "position": {
-    "x": 359.09090909090907,
-    "y": 402.27272727272725,
-    "z": 12000,
-    "height": 309.09090909090907,
-    "width": 455.68181818181819,
-    "tabOrder": 12000
+    "x": 359.579853085883,
+    "y": 417.57660358360607,
+    "z": 11000,
+    "height": 294.20169797935881,
+    "width": 455.53811300029753,
+    "tabOrder": 11000
   },
   "visual": {
     "visualType": "clusteredColumnChart",
@@ -407,7 +407,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -418,6 +418,17 @@
               "expr": {
                 "Literal": {
                   "Value": "15D"
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#012A50'"
+                    }
+                  }
                 }
               }
             }
@@ -462,7 +473,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -481,7 +492,7 @@
             "position": {
               "expr": {
                 "Literal": {
-                  "Value": "'Inner'"
+                  "Value": "'Outer'"
                 }
               }
             }

@@ -3,10 +3,10 @@
   "name": "c372fb307372e8cb8888",
   "position": {
     "x": 451.32016750955404,
-    "y": 410.19519897480495,
+    "y": 402.81379436600383,
     "z": 6000,
-    "height": 298.4196434701023,
-    "width": 394.3779033845168,
+    "height": 305.80104807890342,
+    "width": 384.88752603034396,
     "tabOrder": 6000
   },
   "visual": {
@@ -501,6 +501,29 @@
                   "Value": "'left'"
                 }
               }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#153451'"
+                    }
+                  }
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -526,8 +549,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#780b70'"
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
                     }
                   }
                 }
@@ -536,7 +560,7 @@
             "width": {
               "expr": {
                 "Literal": {
-                  "Value": "3D"
+                  "Value": "1D"
                 }
               }
             }
@@ -608,7 +632,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "30D"
+                  "Value": "16D"
                 }
               }
             }
@@ -622,6 +646,17 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#012A50'"
+                    }
+                  }
                 }
               }
             }

@@ -3,10 +3,10 @@
   "name": "8f2104ed19d85c0de4bc",
   "position": {
     "x": 10.544863726858738,
-    "y": 76.9775052060688,
+    "y": 75.923018833382912,
     "z": 0,
-    "height": 106.50312364127326,
-    "width": 169.77230600242569,
+    "height": 107.55761001395913,
+    "width": 167.66333325705395,
     "tabOrder": 0
   },
   "visual": {
@@ -116,7 +116,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             },
@@ -287,6 +287,13 @@
               "expr": {
                 "Literal": {
                   "Value": "'center'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "24D"
                 }
               }
             }
@@ -489,7 +496,7 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
                     }
                   }
@@ -516,6 +523,17 @@
                   "Value": "true"
                 }
               }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#012A50'"
+                    }
+                  }
+                }
+              }
             }
           }
         }
@@ -526,7 +544,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
+                  "Value": "false"
                 }
               }
             }
@@ -552,7 +570,7 @@
             "show": {
               "expr": {
                 "Literal": {
-                  "Value": "false"
+                  "Value": "true"
                 }
               }
             },
@@ -572,6 +590,19 @@
               "expr": {
                 "Literal": {
                   "Value": "'Outer'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "divider": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
                 }
               }
             }

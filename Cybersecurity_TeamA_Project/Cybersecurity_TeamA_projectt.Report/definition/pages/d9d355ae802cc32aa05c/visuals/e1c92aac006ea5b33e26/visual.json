@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "e1c92aac006ea5b33e26",
   "position": {
-    "x": 333.21769376873613,
-    "y": 8.4358909814869918,
+    "x": 324.99065930605985,
+    "y": 8.5976364895783046,
     "z": 0,
-    "height": 61.160209615780687,
-    "width": 485.06373143550195,
+    "height": 60.183455427048123,
+    "width": 519.29724397052951,
     "tabOrder": 0
   },
   "visual": {
@@ -19,13 +19,7 @@
               {
                 "textRuns": [
                   {
-                    "value": "Threat & Network Analysis",
-                    "textStyle": {
-                      "fontWeight": "bold",
-                      "fontFamily": "Lucida Sans Unicode",
-                      "fontSize": "24pt",
-                      "color": "#2e0534"
-                    }
+                    "value": ""
                   }
                 ],
                 "horizontalTextAlignment": "center"
@@ -42,7 +36,7 @@
             "transparency": {
               "expr": {
                 "Literal": {
-                  "Value": "44D"
+                  "Value": "0D"
                 }
               }
             },
@@ -51,7 +45,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#7E587C'"
+                      "Value": "'#052441'"
                     }
                   }
                 }
@@ -74,8 +68,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#3F053B'"
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
                     }
                   }
                 }
@@ -91,7 +86,7 @@
             "width": {
               "expr": {
                 "Literal": {
-                  "Value": "4D"
+                  "Value": "1D"
                 }
               }
             }
@@ -112,8 +107,9 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#3F053B'"
+                    "ThemeDataColor": {
+                      "ColorId": 2,
+                      "Percent": -0.5
                     }
                   }
                 }
@@ -122,14 +118,102 @@
             "position": {
               "expr": {
                 "Literal": {
-                  "Value": "'Inner'"
+                  "Value": "'Outer'"
                 }
               }
             },
             "preset": {
               "expr": {
                 "Literal": {
-                  "Value": "'Bottom'"
+                  "Value": "'BottomRight'"
+                }
+              }
+            },
+            "angle": {
+              "expr": {
+                "Literal": {
+                  "Value": "180L"
+                }
+              }
+            },
+            "shadowDistance": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            },
+            "shadowBlur": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            },
+            "shadowSpread": {
+              "expr": {
+                "Literal": {
+                  "Value": "3L"
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "70L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Threat & Network Analysis'"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "30D"
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'center'"
                 }
               }
             }
