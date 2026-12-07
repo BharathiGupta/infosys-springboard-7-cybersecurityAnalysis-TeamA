@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "2c5e65f15a7420749a71",
   "position": {
     "x": 22.093085974649046,
@@ -23,7 +23,6 @@
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "24pt",
-                      "textDecoration": "underline",
                       "color": "#ffffff"
                     }
                   }
@@ -62,6 +61,13 @@
                       "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
                 }
               }
             }
@@ -130,7 +136,7 @@
             "position": {
               "expr": {
                 "Literal": {
-                  "Value": "'Inner'"
+                  "Value": "'Outer'"
                 }
               }
             }

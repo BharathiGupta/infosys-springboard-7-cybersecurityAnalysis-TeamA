@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "71d78aafe1c815ffb39a",
   "position": {
     "x": 12.857142857142858,
@@ -19,15 +19,24 @@
               {
                 "textRuns": [
                   {
-                    "value": "  ",
+                    "value": "  Geographic Threat Intelligence &",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "24pt",
+                      "textDecoration": "underline",
                       "color": "#ffffff"
                     }
                   },
                   {
-                    "value": "Geographic Threat Intelligence & Analysis",
+                    "value": " ",
+                    "textStyle": {
+                      "fontSize": "24pt",
+                      "textDecoration": "underline",
+                      "color": "#ffffff"
+                    }
+                  },
+                  {
+                    "value": "Analysis",
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "24pt",
@@ -86,6 +95,13 @@
               "expr": {
                 "Literal": {
                   "Value": "8D"
+                }
+              }
+            },
+            "width": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
                 }
               }
             }
