@@ -77,16 +77,6 @@
       "type": "RegisteredResources",
       "items": [
         {
-          "name": "Circuit_board_technology_backg5712022855744734.jpg",
-          "path": "Circuit_board_technology_backg5712022855744734.jpg",
-          "type": "Image"
-        },
-        {
-          "name": "Circuit_board_technology_backg9356475204753154.jpg",
-          "path": "Circuit_board_technology_backg9356475204753154.jpg",
-          "type": "Image"
-        },
-        {
           "name": "Futuristic_Cybersecurity_Netwo19151333655289782.png",
           "path": "Futuristic_Cybersecurity_Netwo19151333655289782.png",
           "type": "Image"
@@ -97,13 +87,63 @@
           "type": "Image"
         },
         {
+          "name": "WhatsApp_Image_2026-12-05_at_10022971428616077594.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_10022971428616077594.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_102604929391184241.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_102604929391184241.jpeg",
+          "type": "Image"
+        },
+        {
           "name": "WhatsApp_Image_2026-12-05_at_119218516044490908.jpeg",
           "path": "WhatsApp_Image_2026-12-05_at_119218516044490908.jpeg",
           "type": "Image"
         },
         {
+          "name": "WhatsApp_Image_2026-12-05_at_120211918471648493.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_120211918471648493.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_131226666571228534.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_131226666571228534.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_14418408845063191.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_14418408845063191.jpeg",
+          "type": "Image"
+        },
+        {
           "name": "WhatsApp_Image_2026-12-05_at_145131487327544884.jpeg",
           "path": "WhatsApp_Image_2026-12-05_at_145131487327544884.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_16517675543514404.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_16517675543514404.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_17558591772069285.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_17558591772069285.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_1818265703092464.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_1818265703092464.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_19795596370536004.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_19795596370536004.jpeg",
+          "type": "Image"
+        },
+        {
+          "name": "WhatsApp_Image_2026-12-05_at_19812046544790156.jpeg",
+          "path": "WhatsApp_Image_2026-12-05_at_19812046544790156.jpeg",
           "type": "Image"
         }
       ]

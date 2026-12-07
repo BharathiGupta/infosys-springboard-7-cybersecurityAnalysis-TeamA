@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "43792917c9d4c3756d72",
   "position": {
-    "x": 1438.7786851479391,
-    "y": 502.48382484794149,
+    "x": 1234.4352630431097,
+    "y": 182.56912302808541,
     "z": 1000,
-    "height": 185.91901519373835,
-    "width": 291.44061841180604,
+    "height": 214.39309860178838,
+    "width": 328.28943223398846,
     "tabOrder": 1000
   },
   "visual": {
@@ -77,6 +77,29 @@
             "metadata": "Sum(Cybersecurity_attacks.Packet Length)"
           }
         }
+      ],
+      "value": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "32D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
       ]
     },
     "visualContainerObjects": {
@@ -126,6 +149,13 @@
                   }
                 }
               }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "20D"
+                }
+              }
             }
           }
         }
@@ -169,6 +199,19 @@
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
                 }
               }
             }

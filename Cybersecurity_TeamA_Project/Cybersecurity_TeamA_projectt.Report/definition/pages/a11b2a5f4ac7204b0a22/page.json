@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
   "name": "a11b2a5f4ac7204b0a22",
   "displayName": "01 - Cybersecurity Incident Overview ",
   "displayOption": "FitToPage",
@@ -32,7 +32,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'Circuit board technology background _ Premium Vector.jpg'"
+                    "Value": "'WhatsApp Image 2026-12-05 at 11.33.56 PM.jpeg'"
                   }
                 }
               },
@@ -41,14 +41,14 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "Circuit_board_technology_backg9356475204753154.jpg"
+                    "ItemName": "WhatsApp_Image_2026-12-05_at_120211918471648493.jpeg"
                   }
                 }
               },
               "scaling": {
                 "expr": {
                   "Literal": {
-                    "Value": "'Fit'"
+                    "Value": "'Normal'"
                   }
                 }
               }
@@ -65,7 +65,7 @@
               "name": {
                 "expr": {
                   "Literal": {
-                    "Value": "'Circuit board technology background _ Premium Vector.jpg'"
+                    "Value": "'WhatsApp Image 2026-12-05 at 11.33.56 PM.jpeg'"
                   }
                 }
               },
@@ -74,7 +74,7 @@
                   "ResourcePackageItem": {
                     "PackageName": "RegisteredResources",
                     "PackageType": 1,
-                    "ItemName": "Circuit_board_technology_backg5712022855744734.jpg"
+                    "ItemName": "WhatsApp_Image_2026-12-05_at_1818265703092464.jpeg"
                   }
                 }
               },
