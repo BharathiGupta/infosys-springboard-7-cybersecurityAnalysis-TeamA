@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "159b6d8f30c90c9a749b",
   "position": {
-    "x": 826.19047619047626,
-    "y": 130.95238095238096,
+    "x": 377.14285714285717,
+    "y": 214.28571428571431,
     "z": 3000,
-    "height": 298.8095238095238,
-    "width": 445.23809523809524,
+    "height": 498.57142857142861,
+    "width": 354.28571428571433,
     "tabOrder": 3000
   },
   "visual": {
@@ -325,7 +325,7 @@
             "fontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "15D"
+                  "Value": "17D"
                 }
               }
             },
@@ -345,6 +345,13 @@
                       "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Average Anomaly Score Across Severity'"
                 }
               }
             }

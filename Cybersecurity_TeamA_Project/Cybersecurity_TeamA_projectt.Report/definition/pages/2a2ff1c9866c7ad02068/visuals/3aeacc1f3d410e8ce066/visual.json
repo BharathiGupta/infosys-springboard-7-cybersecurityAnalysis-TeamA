@@ -1,13 +1,13 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
-  "name": "10928780c1665aebc536",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "3aeacc1f3d410e8ce066",
   "position": {
-    "x": 741.66666666666674,
-    "y": 11.904761904761905,
-    "z": 0,
-    "height": 110.71428571428572,
-    "width": 252.38095238095238,
-    "tabOrder": 0
+    "x": 741.42857142857144,
+    "y": 25.714285714285715,
+    "z": 9001,
+    "height": 155.71428571428572,
+    "width": 264.28571428571428,
+    "tabOrder": 9001
   },
   "visual": {
     "visualType": "cardVisual",
@@ -17,22 +17,17 @@
           "projections": [
             {
               "field": {
-                "Aggregation": {
+                "Measure": {
                   "Expression": {
-                    "Column": {
-                      "Expression": {
-                        "SourceRef": {
-                          "Entity": "Cybersecurity_attacks"
-                        }
-                      },
-                      "Property": "Alerts/Warnings"
+                    "SourceRef": {
+                      "Entity": "Cybersecurity_attacks"
                     }
                   },
-                  "Function": 5
+                  "Property": "Total Firewall Logs KPI"
                 }
               },
-              "queryRef": "Min(Cybersecurity_attacks.Alerts/Warnings)",
-              "nativeQueryRef": "Count of Alerts/Warnings"
+              "queryRef": "Cybersecurity_attacks.Total Firewall Logs KPI",
+              "nativeQueryRef": "Total Firewall Logs KPI"
             }
           ]
         }
@@ -41,18 +36,13 @@
         "sort": [
           {
             "field": {
-              "Aggregation": {
+              "Measure": {
                 "Expression": {
-                  "Column": {
-                    "Expression": {
-                      "SourceRef": {
-                        "Entity": "Cybersecurity_attacks"
-                      }
-                    },
-                    "Property": "Alerts/Warnings"
+                  "SourceRef": {
+                    "Entity": "Cybersecurity_attacks"
                   }
                 },
-                "Function": 5
+                "Property": "Total Firewall Logs KPI"
               }
             },
             "direction": "Descending"
@@ -62,35 +52,6 @@
       }
     },
     "objects": {
-      "layout": [
-        {
-          "properties": {
-            "calloutSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "100D"
-                }
-              }
-            }
-          }
-        }
-      ],
-      "value": [
-        {
-          "properties": {
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "false"
-                }
-              }
-            }
-          },
-          "selector": {
-            "id": "default"
-          }
-        }
-      ],
       "label": [
         {
           "properties": {
@@ -100,29 +61,33 @@
                   "Value": "true"
                 }
               }
-            },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
+            }
+          },
+          "selector": {
+            "id": "default"
+          }
+        }
+      ],
+      "value": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1000D"
                 }
               }
             },
-            "fontSize": {
+            "labelPrecision": {
               "expr": {
                 "Literal": {
-                  "Value": "11D"
+                  "Value": "2L"
                 }
               }
             }
           },
           "selector": {
-            "id": "default"
+            "metadata": "Cybersecurity_attacks.Total Firewall Logs KPI"
           }
         }
       ]
@@ -162,5 +127,23 @@
       ]
     },
     "drillFilterOtherVisuals": true
+  },
+  "filterConfig": {
+    "filters": [
+      {
+        "name": "e00cedbd0a42c27e1980",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Cybersecurity_attacks"
+              }
+            },
+            "Property": "Total Firewall Logs KPI"
+          }
+        },
+        "type": "Advanced"
+      }
+    ]
   }
 }

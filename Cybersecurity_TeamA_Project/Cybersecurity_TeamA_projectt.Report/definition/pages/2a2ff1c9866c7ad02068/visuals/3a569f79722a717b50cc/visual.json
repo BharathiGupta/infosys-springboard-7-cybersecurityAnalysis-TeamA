@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
   "name": "3a569f79722a717b50cc",
   "position": {
-    "x": 12.121212121212121,
-    "y": 213.63636363636363,
+    "x": 11.428571428571429,
+    "y": 214.28571428571431,
     "z": 2000,
-    "height": 498.48484848484844,
-    "width": 365.15151515151513,
+    "height": 497.14285714285717,
+    "width": 354.28571428571433,
     "tabOrder": 2000
   },
   "visual": {
@@ -452,7 +452,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Action Taken by Severity Level'"
+                  "Value": "'Response Actions by Severity'"
                 }
               }
             },

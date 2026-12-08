@@ -1,16 +1,16 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
-  "name": "e344176bbdb354917602",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "7936765ef2d82b8bc9f8",
   "position": {
-    "x": 390.54054054054052,
-    "y": 213.51351351351352,
-    "z": 5000,
-    "height": 250,
-    "width": 422.97297297297297,
-    "tabOrder": 5000
+    "x": 477.5,
+    "y": 431.25,
+    "z": 7000,
+    "height": 277.5,
+    "width": 792.5,
+    "tabOrder": 7000
   },
   "visual": {
-    "visualType": "clusteredBarChart",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
         "Category": {
@@ -23,11 +23,11 @@
                       "Entity": "Cybersecurity_attacks"
                     }
                   },
-                  "Property": "IDS/IPS Alerts"
+                  "Property": "Month Name"
                 }
               },
-              "queryRef": "Cybersecurity_attacks.IDS/IPS Alerts",
-              "nativeQueryRef": "IDS/IPS Alerts",
+              "queryRef": "Cybersecurity_attacks.Month Name",
+              "nativeQueryRef": "Month Name",
               "active": true
             }
           ]
@@ -42,11 +42,11 @@
                       "Entity": "Cybersecurity_attacks"
                     }
                   },
-                  "Property": "Total Incidents"
+                  "Property": "Geo-Tagged Incidents"
                 }
               },
-              "queryRef": "Cybersecurity_attacks.Total Incidents",
-              "nativeQueryRef": "Total Incidents"
+              "queryRef": "Cybersecurity_attacks.Geo-Tagged Incidents",
+              "nativeQueryRef": "Geo-Tagged Incidents"
             }
           ]
         }
@@ -61,7 +61,7 @@
                     "Entity": "Cybersecurity_attacks"
                   }
                 },
-                "Property": "Total Incidents"
+                "Property": "Geo-Tagged Incidents"
               }
             },
             "direction": "Descending"
@@ -71,30 +71,71 @@
       }
     },
     "objects": {
-      "dataPoint": [
+      "categoryAxis": [
         {
           "properties": {
-            "fill": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "labelColor": {
               "solid": {
                 "color": {
                   "expr": {
-                    "Literal": {
-                      "Value": "'#2878B5'"
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
                     }
                   }
+                }
+              }
+            },
+            "titleBold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "titleFontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
                 }
               }
             }
           }
         }
       ],
-      "categoryAxis": [
+      "valueAxis": [
         {
           "properties": {
             "bold": {
               "expr": {
                 "Literal": {
                   "Value": "true"
+                }
+              }
+            },
+            "labelColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0
+                    }
+                  }
                 }
               }
             },
@@ -112,84 +153,10 @@
                 }
               }
             },
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "titleColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "valueAxis": [
-        {
-          "properties": {
-            "titleBold": {
+            "titleFontSize": {
               "expr": {
                 "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "bold": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
-                }
-              }
-            },
-            "labelColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            },
-            "titleColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
-                }
-              }
-            }
-          }
-        }
-      ],
-      "labels": [
-        {
-          "properties": {
-            "show": {
-              "expr": {
-                "Literal": {
-                  "Value": "true"
+                  "Value": "10D"
                 }
               }
             }
@@ -201,17 +168,27 @@
       "title": [
         {
           "properties": {
-            "text": {
-              "expr": {
-                "Literal": {
-                  "Value": "'Incident Distribution by IDS/IPS  Alerts'"
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 3,
+                      "Percent": -0.5
+                    }
+                  }
                 }
               }
             },
-            "fontSize": {
-              "expr": {
-                "Literal": {
-                  "Value": "15D"
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 0,
+                      "Percent": 0
+                    }
+                  }
                 }
               }
             },
@@ -222,15 +199,23 @@
                 }
               }
             },
-            "fontColor": {
-              "solid": {
-                "color": {
-                  "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
-                    }
-                  }
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
                 }
               }
             }
@@ -275,7 +260,21 @@
   "filterConfig": {
     "filters": [
       {
-        "name": "c7cb215d007e06a85ddb",
+        "name": "ee22886f0d0c655e1828",
+        "field": {
+          "Measure": {
+            "Expression": {
+              "SourceRef": {
+                "Entity": "Cybersecurity_attacks"
+              }
+            },
+            "Property": "Geo-Tagged Incidents"
+          }
+        },
+        "type": "Advanced"
+      },
+      {
+        "name": "7f84913fa1309ed270d2",
         "field": {
           "Column": {
             "Expression": {
@@ -283,56 +282,10 @@
                 "Entity": "Cybersecurity_attacks"
               }
             },
-            "Property": "IDS/IPS Alerts"
+            "Property": "Month Name"
           }
         },
-        "type": "Categorical",
-        "filter": {
-          "Version": 2,
-          "From": [
-            {
-              "Name": "c",
-              "Entity": "Cybersecurity_attacks",
-              "Type": 0
-            }
-          ],
-          "Where": [
-            {
-              "Condition": {
-                "In": {
-                  "Expressions": [
-                    {
-                      "Column": {
-                        "Expression": {
-                          "SourceRef": {
-                            "Source": "c"
-                          }
-                        },
-                        "Property": "IDS/IPS Alerts"
-                      }
-                    }
-                  ],
-                  "Values": [
-                    [
-                      {
-                        "Literal": {
-                          "Value": "'Alert Data'"
-                        }
-                      }
-                    ]
-                  ]
-                }
-              }
-            }
-          ]
-        },
-        "objects": {
-          "general": [
-            {
-              "properties": {}
-            }
-          ]
-        }
+        "type": "Categorical"
       }
     ]
   }
