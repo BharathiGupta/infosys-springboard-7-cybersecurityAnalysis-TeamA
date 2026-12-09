@@ -2,11 +2,11 @@
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "67b73e4fba5591201e35",
   "position": {
-    "x": 392.77108433734941,
-    "y": 119.27710843373495,
+    "x": 393.02437154901986,
+    "y": 119.76778186257114,
     "z": 4000,
-    "height": 261.44578313253015,
-    "width": 397.59036144578317,
+    "height": 260.46585570112558,
+    "width": 390.69878355168839,
     "tabOrder": 4000
   },
   "visual": {
@@ -182,6 +182,25 @@
                   "Value": "15D"
                 }
               }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 1,
+                      "Percent": 0.1
+                    }
+                  }
+                }
+              }
+            },
+            "gridlineThickness": {
+              "expr": {
+                "Literal": {
+                  "Value": "3D"
+                }
+              }
             }
           }
         }
@@ -345,7 +364,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Incident Distribution by Log Source'"
+                  "Value": "'Incidents by Log Source'"
                 }
               }
             },
@@ -368,8 +387,19 @@
                 "color": {
                   "expr": {
                     "ThemeDataColor": {
-                      "ColorId": 1,
+                      "ColorId": 0,
                       "Percent": 0
+                    }
+                  }
+                }
+              }
+            },
+            "background": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#052441'"
                     }
                   }
                 }
@@ -404,6 +434,44 @@
               "expr": {
                 "Literal": {
                   "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "dropShadow": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 3,
+                      "Percent": -0.5
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "16D"
                 }
               }
             }

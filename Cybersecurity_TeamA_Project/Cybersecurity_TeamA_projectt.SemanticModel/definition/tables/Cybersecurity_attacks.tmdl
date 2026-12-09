@@ -81,117 +81,93 @@ table Cybersecurity_attacks
 			FORMAT(COUNTROWS('Cybersecurity_attacks'), "#,##0")
 		lineageTag: 71a2fb9b-4d19-4229-82e5-380e49d26b94
 
-	measure 'Total Alerts' =
+	measure 'Security Log Records' = ```
 			
 			COUNTROWS(
 			    FILTER(
+			        'cybersecurity_attacks',
+			        VAR Firewall =
+			            TRIM(COALESCE('cybersecurity_attacks'[Firewall Logs], ""))
+			        VAR IDS =
+			            TRIM(COALESCE('cybersecurity_attacks'[IDS/IPS Alerts], ""))
+			        RETURN
+			            (Firewall <> "" && Firewall <> "Unknown")
+			            ||
+			            (IDS <> "" && IDS <> "Unknown")
+			    )
+			)
+			
+			```
+		formatString: 0
+		lineageTag: 6e1ea4d9-3c58-4c76-8d19-fdbcfc9eadb5
+
+	measure 'Total Geographic Locations' =
+			
+			DISTINCTCOUNT('Cybersecurity_attacks'[Geo-location Data])
+		formatString: 0
+		lineageTag: 52c2923f-ecd3-4d34-8d97-f40d04c78dc0
+
+	measure 'Geo-Tagged Incidents' =
+			
+			CALCULATE(
+			    COUNTROWS('Cybersecurity_attacks'),
+			    FILTER(
 			        'Cybersecurity_attacks',
-			        LEN(TRIM('Cybersecurity_attacks'[Alerts/Warnings] & "")) > 0
+			        NOT(ISBLANK('Cybersecurity_attacks'[Geo-location Data]))
 			    )
 			)
 		formatString: 0
-		lineageTag: 8bf76c4b-fc66-4599-937f-6d6c6a7dff58
+		lineageTag: 93966e60-ec81-4102-8862-8b83a1f0ca41
 
-	measure Measure
-		lineageTag: c6212e74-69bf-4e75-be18-0a1338da948b
+	measure 'Incident Count' =
+			
+			COUNTROWS('Cybersecurity_attacks')
+		formatString: 0
+		lineageTag: 922825da-bd43-4515-a077-be5fd5dadb56
 
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure 'Total Malware' =
+	measure 'Security Alert Incidents' = ```
 			
 			COUNTROWS(
 			    FILTER(
-			        'Cybersecurity_attacks',
-			        LEN(TRIM('Cybersecurity_attacks'[Malware Indicators] & "")) > 0
+			        'cybersecurity_attacks',
+			        VAR AlertValue =
+			            TRIM(
+			                COALESCE(
+			                    'cybersecurity_attacks'[Alerts/Warnings],
+			                    ""
+			                )
+			            )
+			        RETURN
+			            AlertValue <> ""
+			                && AlertValue <> "Unknown"
 			    )
 			)
-		formatString: 0
-		lineageTag: bbe18d57-f2b6-4eb5-a3fb-865dfb0cc95a
-
-	measure 'Measure 2'
-		lineageTag: 94ac0ab7-e3d4-4b32-a29c-1950ab5ffd29
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure 'Measure 3'
-		lineageTag: b4b537db-4398-409e-a465-f8152a4ac2cd
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure 'Total IDS Alerts' =
 			
-			COUNTA('cybersecurity_attacks'[IDS/IPS Alerts])
+			```
 		formatString: 0
-		lineageTag: de931796-5b46-465c-8f5b-323c3975d059
+		lineageTag: 2e8d5431-4048-4c43-b17d-427846b45c47
 
-	measure 'Measure 4'
-		lineageTag: 63f51466-cb6a-4551-9ee6-9b29045d453a
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure 'IDS Alerts' =
-			
-			COUNTA('cybersecurity_attacks'[IDS/IPS Alerts])
-		formatString: 0
-		lineageTag: 511a1bb8-b4b9-41fd-8e36-d8420e35769d
-
-	measure 'Test IDS Count' =
+	measure 'Malware-Flagged Incidents' = ```
 			
 			COUNTROWS(
 			    FILTER(
-			        'Cybersecurity_attacks',
-			        LEN(TRIM('Cybersecurity_attacks'[IDS/IPS Alerts] & "")) > 0
+			        'cybersecurity_attacks',
+			        VAR Malware =
+			            TRIM(
+			                COALESCE(
+			                    'cybersecurity_attacks'[Malware Indicators],
+			                    ""
+			                )
+			            )
+			        RETURN
+			            Malware <> ""
+			                && Malware <> "Unknown"
 			    )
 			)
-		formatString: 0
-		lineageTag: 9e97636e-5435-458f-ae64-9c8cf8729902
-
-	measure 'Measure 5'
-		lineageTag: fb63551b-8454-453c-b87b-a6e38e2b3c40
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure Malware =
 			
-			COUNTROWS(
-			    FILTER(
-			        'Cybersecurity_attacks',
-			        NOT(ISBLANK('Cybersecurity_attacks'[Malware Indicators]))
-			    )
-			)
+			```
 		formatString: 0
-		lineageTag: dac90caf-3c9a-4f8d-9658-6e96607247e5
-
-	measure 'Measure 6'
-		lineageTag: 5d4fac86-f965-478c-bf66-97e3d3d586f2
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure 'Measure 7'
-		lineageTag: da149722-cd44-46b4-9157-a260993503d3
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure 'Measure 8'
-		lineageTag: 54fc0756-7a70-4e17-af65-89277f86c5eb
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
-
-	measure 'Total Firewall Logs KPI' =
-			
-			COUNTROWS(
-			    FILTER(
-			        'Cybersecurity_attacks',
-			        LEN(TRIM('Cybersecurity_attacks'[Firewall Logs] & "")) > 0
-			    )
-			)
-		formatString: 0
-		lineageTag: 6d3897a1-e2e2-4c4a-8bb9-1e8e0121cb2a
-
-	measure 'Measure 9'
-		lineageTag: 3c51841f-10bd-4997-b042-a61528fd3874
-
-		annotation 43dbc3e8-3a1c-4b6f-9923-b49ff7d6691c = True
+		lineageTag: dba54d01-fdb0-43c2-93ab-6f3aa2fcff18
 
 	column Timestamp
 		dataType: dateTime
@@ -513,18 +489,85 @@ table Cybersecurity_attacks
 
 		annotation SummarizationSetBy = Automatic
 
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 97e16e56-f1b8-49ce-8f29-2e3c40e7d1d7
+		summarizeBy: sum
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Name'
+		dataType: string
+		lineageTag: 78895cc1-e8de-466f-be35-11598c232fff
+		summarizeBy: none
+		sourceColumn: Month Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Month Number'
+		dataType: int64
+		formatString: 0
+		lineageTag: a89afae3-2e44-469a-af7e-955adb305cb9
+		summarizeBy: sum
+		sourceColumn: Month Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Day
+		dataType: int64
+		formatString: 0
+		lineageTag: af76d2ae-b74f-44d8-bd82-bbb3daca5a30
+		summarizeBy: sum
+		sourceColumn: Day
+
+		annotation SummarizationSetBy = Automatic
+
+	column Hour
+		dataType: int64
+		formatString: 0
+		lineageTag: 93db2fdf-58e2-4415-ad5d-f5710358c8e8
+		summarizeBy: sum
+		sourceColumn: Hour
+
+		annotation SummarizationSetBy = Automatic
+
 	partition Cybersecurity_attacks = m
 		mode: import
 		source =
 				let
-				    Source = Csv.Document(File.Contents("C:\Users\gowsh\Downloads\cybersecurity_attacks (2).csv"), [Delimiter = ",", Columns = 25, Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Source = Csv.Document(File.Contents("E:\cybersecurity CSV TRY\cybersecurity_attacks.csv"),[Delimiter=",", Columns=25, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
 				
 				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
 				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"Timestamp", type datetime}, {"Source IP Address", type text}, {"Destination IP Address", type text}, {"Source Port", Int64.Type}, {"Destination Port", Int64.Type}, {"Protocol", type text}, {"Packet Length", Int64.Type}, {"Packet Type", type text}, {"Traffic Type", type text}, {"Payload Data", type text}, {"Malware Indicators", type text}, {"Anomaly Scores", type number}, {"Alerts/Warnings", type text}, {"Attack Type", type text}, {"Attack Signature", type text}, {"Action Taken", type text}, {"Severity Level", type text}, {"User Information", type text}, {"Device Information", type text}, {"Network Segment", type text}, {"Geo-location Data", type text}, {"Proxy Information", type text}, {"Firewall Logs", type text}, {"IDS/IPS Alerts", type text}, {"Log Source", type text}}),
 				    #"Trimmed Text" = Table.TransformColumns(#"Changed Type",{{"Firewall Logs", Text.Trim, type text}, {"Proxy Information", Text.Trim, type text}, {"IDS/IPS Alerts", Text.Trim, type text}, {"Alerts/Warnings", Text.Trim, type text}, {"Malware Indicators", Text.Trim, type text}}),
-				    #"Cleaned Text" = Table.TransformColumns(#"Trimmed Text",{{"Firewall Logs", Text.Clean, type text}, {"Proxy Information", Text.Clean, type text}, {"IDS/IPS Alerts", Text.Clean, type text}, {"Alerts/Warnings", Text.Clean, type text}, {"Malware Indicators", Text.Clean, type text}})
+				    #"Cleaned Text" = Table.TransformColumns(#"Trimmed Text",{{"Firewall Logs", Text.Clean, type text}, {"Proxy Information", Text.Clean, type text}, {"IDS/IPS Alerts", Text.Clean, type text}, {"Alerts/Warnings", Text.Clean, type text}, {"Malware Indicators", Text.Clean, type text}}),
+				    #"Kept Duplicates" = let columnNames = {"Alerts/Warnings"}, addCount = Table.Group(#"Cleaned Text", columnNames, {{"Count", Table.RowCount, type number}}), selectDuplicates = Table.SelectRows(addCount, each [Count] > 1), removeCount = Table.RemoveColumns(selectDuplicates, "Count") in Table.Join(#"Cleaned Text", columnNames, removeCount, columnNames, JoinKind.Inner),
+				    #"Trimmed Text1" = Table.TransformColumns(Table.TransformColumnTypes(#"Kept Duplicates", {{"Timestamp", type text}, {"Source Port", type text}, {"Destination Port", type text}, {"Packet Length", type text}, {"Anomaly Scores", type text}}, "en-IN"),{{"Malware Indicators", Text.Trim, type text}, {"Timestamp", Text.Trim, type text}, {"Source IP Address", Text.Trim, type text}, {"Destination IP Address", Text.Trim, type text}, {"Source Port", Text.Trim, type text}, {"Destination Port", Text.Trim, type text}, {"Protocol", Text.Trim, type text}, {"Packet Length", Text.Trim, type text}, {"Packet Type", Text.Trim, type text}, {"Traffic Type", Text.Trim, type text}, {"Payload Data", Text.Trim, type text}, {"Anomaly Scores", Text.Trim, type text}, {"Alerts/Warnings", Text.Trim, type text}, {"Attack Type", Text.Trim, type text}, {"Attack Signature", Text.Trim, type text}, {"Action Taken", Text.Trim, type text}, {"Severity Level", Text.Trim, type text}, {"User Information", Text.Trim, type text}, {"Device Information", Text.Trim, type text}, {"Network Segment", Text.Trim, type text}, {"Geo-location Data", Text.Trim, type text}, {"Proxy Information", Text.Trim, type text}, {"Firewall Logs", Text.Trim, type text}, {"IDS/IPS Alerts", Text.Trim, type text}, {"Log Source", Text.Trim, type text}}),
+				    #"Cleaned Text1" = Table.TransformColumns(#"Trimmed Text1",{{"Malware Indicators", Text.Clean, type text}, {"Timestamp", Text.Clean, type text}, {"Source IP Address", Text.Clean, type text}, {"Destination IP Address", Text.Clean, type text}, {"Source Port", Text.Clean, type text}, {"Destination Port", Text.Clean, type text}, {"Protocol", Text.Clean, type text}, {"Packet Length", Text.Clean, type text}, {"Packet Type", Text.Clean, type text}, {"Traffic Type", Text.Clean, type text}, {"Payload Data", Text.Clean, type text}, {"Anomaly Scores", Text.Clean, type text}, {"Alerts/Warnings", Text.Clean, type text}, {"Attack Type", Text.Clean, type text}, {"Attack Signature", Text.Clean, type text}, {"Action Taken", Text.Clean, type text}, {"Severity Level", Text.Clean, type text}, {"User Information", Text.Clean, type text}, {"Device Information", Text.Clean, type text}, {"Network Segment", Text.Clean, type text}, {"Geo-location Data", Text.Clean, type text}, {"Proxy Information", Text.Clean, type text}, {"Firewall Logs", Text.Clean, type text}, {"IDS/IPS Alerts", Text.Clean, type text}, {"Log Source", Text.Clean, type text}}),
+				    #"Changed Type1" = Table.TransformColumnTypes(#"Cleaned Text1",{{"Timestamp", type datetime}, {"Source IP Address", type text}, {"Destination IP Address", type text}, {"Source Port", Int64.Type}, {"Destination Port", Int64.Type}, {"Packet Length", Int64.Type}, {"Anomaly Scores", type number}}),
+				    #"Filtered Rows" = Table.SelectRows(#"Changed Type1", each true),
+				    #"Inserted Year" = Table.AddColumn(#"Filtered Rows", "Year", each Date.Year([Timestamp]), Int64.Type),
+				    #"Inserted Month Name" = Table.AddColumn(#"Inserted Year", "Month Name", each Date.MonthName([Timestamp]), type text),
+				    #"Inserted Month" = Table.AddColumn(#"Inserted Month Name", "Month", each Date.Month([Timestamp]), Int64.Type),
+				    #"Renamed Columns" = Table.RenameColumns(#"Inserted Month",{{"Month", "Month Number"}}),
+				    #"Inserted Day" = Table.AddColumn(#"Renamed Columns", "Day", each Date.Day([Timestamp]), Int64.Type),
+				    #"Inserted Hour" = Table.AddColumn(#"Inserted Day", "Hour", each Time.Hour([Timestamp]), Int64.Type),
+				    #"Replaced Value" = Table.ReplaceValue(#"Inserted Hour","","Not Recorded",Replacer.ReplaceValue,{"Alerts/Warnings"}),
+				    #"Replaced Value1" = Table.ReplaceValue(#"Replaced Value","","Not Recorded",Replacer.ReplaceValue,{"Malware Indicators"}),
+				    #"Replaced Value2" = Table.ReplaceValue(#"Replaced Value1","","Not Recorded",Replacer.ReplaceValue,{"Proxy Information"}),
+				    #"Replaced Value3" = Table.ReplaceValue(#"Replaced Value2","","Not Recorded",Replacer.ReplaceValue,{"Firewall Logs"}),
+				    #"Replaced Value4" = Table.ReplaceValue(#"Replaced Value3","","Not Recorded",Replacer.ReplaceValue,{"IDS/IPS Alerts"}),
+				    #"Sorted Rows" = Table.Sort(#"Replaced Value4",{{"Month Name", Order.Ascending}, {"Year", Order.Ascending}, {"Day", Order.Ascending}, {"Hour", Order.Ascending}, {"IDS/IPS Alerts", Order.Ascending}, {"Timestamp", Order.Ascending}}),
+				    #"Replaced Value5" = Table.ReplaceValue(#"Sorted Rows","Not Recorded","Unknown",Replacer.ReplaceText,{"Malware Indicators"}),
+				    #"Replaced Value6" = Table.ReplaceValue(#"Replaced Value5","Not Recorded","Unknown",Replacer.ReplaceText,{"Alerts/Warnings"}),
+				    #"Replaced Value7" = Table.ReplaceValue(#"Replaced Value6","Not Recorded","Unknown",Replacer.ReplaceText,{"Proxy Information"}),
+				    #"Replaced Value8" = Table.ReplaceValue(#"Replaced Value7","Not Recorded","Unknown",Replacer.ReplaceText,{"Firewall Logs"}),
+				    #"Replaced Value9" = Table.ReplaceValue(#"Replaced Value8","Not Recorded","Unknown",Replacer.ReplaceText,{"IDS/IPS Alerts"}),
+				    #"Filtered Rows1" = Table.SelectRows(#"Replaced Value9", each true)
 				in
-				    #"Cleaned Text"
+				    #"Filtered Rows1"
 
 	annotation PBI_NavigationStepName = Navigation
 
