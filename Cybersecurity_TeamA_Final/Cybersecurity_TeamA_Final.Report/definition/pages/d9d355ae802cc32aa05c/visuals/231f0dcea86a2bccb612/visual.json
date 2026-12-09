@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "231f0dcea86a2bccb612",
   "position": {
     "x": 451.32016750955404,
@@ -448,37 +448,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "9bdef197a2975fca50d6",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Protocol"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "e2c5eaee5da49ac3cef7",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Total Incidents"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

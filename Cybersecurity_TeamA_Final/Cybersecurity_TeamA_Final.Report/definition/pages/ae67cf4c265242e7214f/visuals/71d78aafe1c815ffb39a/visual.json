@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "71d78aafe1c815ffb39a",
   "position": {
-    "x": 13.333333333333332,
-    "y": 18.888888888888889,
+    "x": 12.790733985323131,
+    "y": 25.581467970646262,
     "z": 2000,
-    "height": 70,
-    "width": 691.11111111111109,
+    "height": 65.1164639252814,
+    "width": 691.86242920611483,
     "tabOrder": 2000
   },
   "visual": {
@@ -23,7 +23,6 @@
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "24pt",
-                      "textDecoration": "underline",
                       "color": "#ffffff"
                     }
                   },
@@ -31,7 +30,6 @@
                     "value": " ",
                     "textStyle": {
                       "fontSize": "24pt",
-                      "textDecoration": "underline",
                       "color": "#ffffff"
                     }
                   },
@@ -40,7 +38,6 @@
                     "textStyle": {
                       "fontWeight": "bold",
                       "fontSize": "24pt",
-                      "textDecoration": "underline",
                       "color": "#ffffff"
                     }
                   }
@@ -63,6 +60,13 @@
                       "Value": "'#052441'"
                     }
                   }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0D"
                 }
               }
             }

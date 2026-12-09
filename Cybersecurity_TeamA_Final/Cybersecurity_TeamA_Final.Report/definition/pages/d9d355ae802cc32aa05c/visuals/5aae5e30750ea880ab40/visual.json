@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "5aae5e30750ea880ab40",
   "position": {
     "x": 8.4358909814869918,
@@ -445,37 +445,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "50e108c6d3c28f35ed9e",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Attack Type"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "9fca8621df252ddcaed5",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Average Anomaly Score"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

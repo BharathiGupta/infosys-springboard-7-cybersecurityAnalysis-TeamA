@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "09629f2cc58d4f94c1f3",
   "position": {
-    "x": 12.857142857142858,
-    "y": 420,
+    "x": 480.2339214489503,
+    "y": 112.79101787057671,
     "z": 6000,
-    "height": 288.57142857142861,
-    "width": 450.00000000000006,
+    "height": 290,
+    "width": 366,
     "tabOrder": 6000
   },
   "visual": {
@@ -149,7 +149,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#D9534F'"
+                      "Value": "'#159D9A'"
                     }
                   }
                 }
@@ -190,7 +190,7 @@
                 "color": {
                   "expr": {
                     "Literal": {
-                      "Value": "'#E5A000'"
+                      "Value": "'#345995'"
                     }
                   }
                 }
@@ -360,43 +360,23 @@
                   "Value": "true"
                 }
               }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "ThemeDataColor": {
+                      "ColorId": 3,
+                      "Percent": -0.5
+                    }
+                  }
+                }
+              }
             }
           }
         }
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "0b5c7676121bef28b1d0",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Attack Type"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "0b4f5846d9596b88f851",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Incident Count"
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }

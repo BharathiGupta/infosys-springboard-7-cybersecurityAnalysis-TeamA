@@ -1,5 +1,5 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "d340bd0620ba640a67b8",
   "position": {
     "x": 853.75,
@@ -234,7 +234,7 @@
             "backgroundTransparency": {
               "expr": {
                 "Literal": {
-                  "Value": "50D"
+                  "Value": "0L"
                 }
               }
             },
@@ -242,9 +242,8 @@
               "solid": {
                 "color": {
                   "expr": {
-                    "ThemeDataColor": {
-                      "ColorId": 1,
-                      "Percent": 0
+                    "Literal": {
+                      "Value": "'#ffffff'"
                     }
                   }
                 }
@@ -449,37 +448,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "587cc6e4915ceaee267f",
-        "field": {
-          "Measure": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Average Anomaly Score"
-          }
-        },
-        "type": "Advanced"
-      },
-      {
-        "name": "d6544034847eb7c82937",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Protocol"
-          }
-        },
-        "type": "Categorical"
-      }
-    ]
   }
 }

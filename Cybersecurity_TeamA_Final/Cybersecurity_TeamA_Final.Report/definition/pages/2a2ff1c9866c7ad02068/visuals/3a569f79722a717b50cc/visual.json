@@ -1,12 +1,12 @@
 {
-  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.4.0/schema.json",
   "name": "3a569f79722a717b50cc",
   "position": {
-    "x": 12.121212121212121,
-    "y": 213.63636363636363,
+    "x": 12.345679012345679,
+    "y": 213.58024691358023,
     "z": 2000,
-    "height": 498.48484848484844,
-    "width": 365.15151515151513,
+    "height": 498.76543209876542,
+    "width": 364.19753086419752,
     "tabOrder": 2000
   },
   "visual": {
@@ -605,56 +605,5 @@
       ]
     },
     "drillFilterOtherVisuals": true
-  },
-  "filterConfig": {
-    "filters": [
-      {
-        "name": "95a4b91e7a2b0915c1b3",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Action Taken"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "2b1e4c4b93b28633dc62",
-        "field": {
-          "Column": {
-            "Expression": {
-              "SourceRef": {
-                "Entity": "Cybersecurity_attacks"
-              }
-            },
-            "Property": "Severity Level"
-          }
-        },
-        "type": "Categorical"
-      },
-      {
-        "name": "cece842d53cff89139b8",
-        "field": {
-          "Aggregation": {
-            "Expression": {
-              "Column": {
-                "Expression": {
-                  "SourceRef": {
-                    "Entity": "Cybersecurity_attacks"
-                  }
-                },
-                "Property": "Action Taken"
-              }
-            },
-            "Function": 5
-          }
-        },
-        "type": "Advanced"
-      }
-    ]
   }
 }
