@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "Cybersecurity_TeamA_Final"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "b88b2f44-f38c-4604-8c44-cff9173c2226"
+  }
+}
