@@ -24,7 +24,7 @@ The project focuses on analysing cybersecurity attack data to identify incident 
 
 The repository contains the following project resources:
 
-- `Cybersecurity_TeamA_Final/` – Main Power BI project, including the report, semantic model, and PBIP file.
+- `Cybersecurity_Threat_Analytics/` – Main Power BI project, including the report, semantic model, and PBIP file.
 - `Data/` – Dataset and related data resources.
 - `TEAM MEMBERS PPT/` – Individual team members' presentation files.
 - `TEAM_PPT/` – Combined team presentation.
