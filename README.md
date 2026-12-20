@@ -24,14 +24,13 @@ The project focuses on analysing cybersecurity attack data to identify incident 
 
 The repository contains the following project resources:
 
-- `Cybersecurity_Threat_Analytics/` – Main Power BI project, including the report, semantic model, and PBIP file.
-- `Data/` – Dataset and related data resources.
-- `TEAM MEMBERS PPT/` – Individual team members' presentation files.
-- `TEAM_PPT/` – Combined team presentation.
-- `TEAM MEMBERS REPORT/` – Individual team members' PDF reports.
-- `TEAM REPORT/` – Combined team project report in PDF format.
+- `TeamA_PowerBI_File.pbix/` – Main Power BI project, including the report, semantic model, and PBIP file.
+- `Team Members PPT/` – Individual team members' presentation files.
+- `TeamA_PPT.pptx/` – Combined team presentation.
+- `Team Members Report/` – Individual team members' PDF reports.
+- `TeamA_Report.pdf/` – Combined team project report in PDF format.
 - `README.md` – Project overview and documentation.
-- `LICENSE` – Project license information.
+- `LICENSE` – MIT license information.
 
 ## 🚀 Key Features
 
@@ -85,10 +84,9 @@ This internship project provided practical experience in data analytics, visuali
 **Team A – Infosys Springboard Virtual Internship 7.0, Batch 04**
 
 - Bharathi Gupta
-- Shiva Sumedha
+- Chigilli Shiva Sumedha
 - Gowshika
-- G Gayathri
-- Aemi Patel
+
 
 **Year:** 2026
 
