@@ -4,91 +4,88 @@
 
 ## 📌 Project Overview
 
-The Cyber Threat Analytics Platform is a cybersecurity data analytics project developed using Microsoft Power BI as part of the **Infosys Springboard Virtual Internship 7.0 – Batch 04**.
+The **Cyber Threat Analytics Platform with Incident Visualization System** is a cybersecurity data analytics and business intelligence project developed using Microsoft Power BI as part of the **Infosys Springboard Virtual Internship 7.0 – Batch 04**.
 
-The project focuses on analysing cybersecurity attack data to identify incident patterns, understand threat severity, examine network behaviour, and generate meaningful security insights through interactive dashboards.
+The project focuses on analysing cybersecurity attack data to identify incident patterns, examine threat severity, understand network behaviour, and generate meaningful security insights through interactive dashboards.
 
 ### Project Workflow
 
 1. Problem Understanding
 2. Data Collection & Understanding
 3. Data Preprocessing
-4. Data Modeling (Model View)
+4. Data Modelling (Model View)
 5. DAX Calculations
 6. Data Analysis & Insights
 7. Dashboard Creation
-8. Report Publishing & Deployment
+8. Report Finalisation & Publishing
 9. Documentation & Project Presentation
 
 ## 🗂️ Project Files
 
-The repository contains the following project resources:
+The repository is organised as follows:
 
-- `Cybersecurity_Threat_Analytics/` – Main Power BI project, including the report, semantic model, and PBIP file.
-- `Data/` – Dataset and related data resources.
-- `TEAM MEMBERS PPT/` – Individual team members' presentation files.
-- `TEAM_PPT/` – Combined team presentation.
-- `TEAM MEMBERS REPORT/` – Individual team members' PDF reports.
-- `TEAM REPORT/` – Combined team project report in PDF format.
-- `README.md` – Project overview and documentation.
-- `LICENSE` – Project license information.
+- `Team Members PPT/` – Individual team members' presentation files.
+- `Team Members Report/` – Individual team members' PDF reports.
+- `TeamA_PPT.pptx` – Consolidated team presentation.
+- `TeamA_PowerBI_File.pbix` – Main Power BI dashboard containing the interactive report and data model.
+- `TeamA_Report.pdf` – Consolidated team project report.
+- `README.md` – Project overview, workflow, and documentation.
+- `LICENSE` – MIT License information.
 
 ## 🚀 Key Features
 
-- Interactive cybersecurity incident analysis using Power BI.
-- Analysis of different cyberattack types and incident severity levels.
-- Identification of threat patterns and security risks.
-- Anomaly score and network behaviour analysis.
-- Geographic threat intelligence and incident visualisation.
-- Security log and incident response analysis.
-- Multiple dashboard pages with interactive visualisations and KPIs.
+- Interactive cybersecurity incident analysis through Power BI dashboards.
+- Analysis of cyberattack types, incident distribution, and severity levels.
+- Identification of threat patterns and potential security risks.
+- Anomaly score analysis and network behaviour monitoring.
+- Geographic analysis of cybersecurity incidents.
+- Security log analysis and incident response insights.
+- Multiple dashboard pages featuring KPIs, charts, and interactive visualisations.
 
 ## 🛠️ Tools & Technologies
 
 - **Microsoft Power BI** – Dashboard development and data visualisation.
-- **Power Query** – Data cleaning and preprocessing.
-- **DAX** – Calculations, measures, and analytical metrics.
+- **Power Query** – Data cleaning, transformation, and preprocessing.
+- **DAX (Data Analysis Expressions)** – Calculations, measures, and analytical metrics.
 - **Power BI Model View** – Data modelling and relationship management.
-- **GitHub & GitLab** – Version control and team collaboration.
-- **CSV Dataset** – Cybersecurity attack data.
+- **GitHub & GitLab** – Version control and project collaboration.
+- **CSV Dataset** – Source data for cybersecurity incident analysis.
 
 ## 👥 Team Learnings & Outcomes
 
 ### 🔧 Technical Skills
 
-- Gained practical experience in data cleaning, preprocessing, and data quality assessment.
-- Developed skills in data modelling, DAX calculations, and interactive Power BI dashboards.
-- Improved analytical skills through cybersecurity data exploration and insight generation.
+- Developed practical skills in data cleaning, preprocessing, and data quality assessment.
+- Gained experience in data modelling, DAX calculations, and interactive dashboard development.
+- Strengthened analytical skills through cybersecurity data exploration and visualisation.
 
 ### 💡 Soft Skills
 
 - Team collaboration and coordination.
 - Problem-solving and analytical thinking.
-- Communication, documentation, and presentation skills.
+- Technical communication, documentation, and presentation.
 
 ## 📈 Future Enhancements
 
-- Integrate real-time cybersecurity data for continuous threat monitoring.
-- Implement machine learning techniques for threat prediction and anomaly detection.
-- Enhance dashboard capabilities with advanced security analytics and automated alerts.
+- Integrate real-time cybersecurity data sources for continuous threat monitoring.
+- Explore machine learning techniques for threat prediction and anomaly detection.
+- Introduce automated alerts and advanced security analytics capabilities.
 
 ## 🏁 Conclusion
 
-The Cyber Threat Analytics Platform demonstrates how data analytics and business intelligence can support cybersecurity incident analysis.
+The Cyber Threat Analytics Platform demonstrates how business intelligence and data analytics can support cybersecurity incident analysis and improve the understanding of potential security risks.
 
-Through data preprocessing, modelling, DAX calculations, and interactive Power BI dashboards, the project transforms cybersecurity data into meaningful insights that help understand attack patterns, security risks, and network behaviour.
+Through data preprocessing, modelling, DAX calculations, and interactive Power BI dashboards, the project transforms cybersecurity data into meaningful insights about attack patterns, incident severity, geographic distribution, and network behaviour.
 
-This internship project provided practical experience in data analytics, visualisation, teamwork, and project documentation.
+The project also provided practical experience in business intelligence, analytical problem-solving, collaborative development, and technical documentation.
 
 ## 💬 Contributors
 
 **Team A – Infosys Springboard Virtual Internship 7.0, Batch 04**
 
 - Bharathi Gupta
-- Shiva Sumedha
+- Chigilli Shiva Sumedha
 - Gowshika
-- G Gayathri
-- Aemi Patel
 
 **Year:** 2026
 
@@ -96,10 +93,11 @@ This internship project provided practical experience in data analytics, visuali
 
 - This project was developed for educational and internship purposes.
 - The analysis is based on the cybersecurity dataset used by the project team.
-- Dashboard insights depend on the available dataset and its contents.
-- The Power BI project files are provided in the repository.
+- Dashboard insights are dependent on the available dataset and its contents.
+- The Power BI dashboard is provided as a `.pbix` file in this repository.
 
 ## 📄 License
 
-This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
-**Developed as part of Infosys Springboard Virtual Internship 7.0 – Batch 4.**
+This project is licensed under the **MIT License**. Refer to the [LICENSE](LICENSE) file for details.
+
+**Developed as part of Infosys Springboard Virtual Internship 7.0 – Batch 04.**
